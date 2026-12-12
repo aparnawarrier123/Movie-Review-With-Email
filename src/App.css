@@ -1,0 +1,29 @@
+*{ 
+	font-size:2vw;
+	font-family:Cambria;
+	text-align:center; 
+}
+body{ 
+	background-color:lightblue;
+}
+.fc{
+	border:solid;
+	padding:2%;
+	margin:auto;
+	width:60%;
+	border-radius:40px;
+	background-color:white;
+}
+
+.btn{
+	margin:2%;
+}
+input[type=radio]{
+	height:20px;
+	width:2%;
+	margin:1%;
+	}
+
+textarea{
+	resize:None;
+}
